@@ -10,14 +10,16 @@
 	// Nested Types
 	.class nested private auto ansi sealed beforefieldinit '<GetMaybeNullAsync>d__7`1'<T>
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!T> '<>t__builder'
@@ -100,14 +102,16 @@
 
 	.class nested private auto ansi sealed beforefieldinit '<GetNonNullAsync>d__4'
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<string> '<>t__builder'
@@ -199,14 +203,16 @@
 
 	.class nested private auto ansi sealed beforefieldinit '<GetNonNullAsyncWithDelay>d__6`1'<T>
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!T> '<>t__builder'
@@ -341,14 +347,16 @@
 
 	.class nested private auto ansi sealed beforefieldinit '<GetNullAsync>d__5'
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<string> '<>t__builder'
@@ -431,14 +439,16 @@
 
 	.class nested private auto ansi sealed beforefieldinit '<GetNullAsyncWithDelay>d__8`1'<class T>
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!T> '<>t__builder'
@@ -563,14 +573,16 @@
 
 	.class nested private auto ansi sealed beforefieldinit '<GetNullAsyncWithDelay2>d__9`1'<class T>
 		extends [netstandard]System.ValueType
-		implements .custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
-			01 00 00 00 00
-		)
-		[netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+		implements [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
 	{
 		.custom instance void [netstandard]System.Runtime.CompilerServices.CompilerGeneratedAttribute::.ctor() = (
 			01 00 00 00
 		)
+		.interfaceimpl type [netstandard]System.Runtime.CompilerServices.IAsyncStateMachine
+			.custom instance void System.Runtime.CompilerServices.NullableAttribute::.ctor(uint8) = (
+				01 00 00 00 00
+			)
+
 		// Fields
 		.field public int32 '<>1__state'
 		.field public valuetype [netstandard]System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!T> '<>t__builder'
